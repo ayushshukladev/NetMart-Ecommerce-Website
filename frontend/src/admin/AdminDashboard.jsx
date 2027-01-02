@@ -161,15 +161,6 @@ const AdminDashboard = () => {
             {/* SIDEBAR */}
             <aside className="admin-sidebar">
 
-                <div className="sidebar-brand">
-                    <div className="sidebar-logo">
-                        🛒
-                    </div>
-                    <h2>
-                        Net<span>Mart</span>
-                    </h2>
-                </div>
-
                 <div className="sidebar-navigation">
 
                     <p className="sidebar-label">MAIN MENU</p>
@@ -242,7 +233,10 @@ const AdminDashboard = () => {
                     <div className="admin-heading-left">
 
                         <div className="admin-heading-logo">
-                            🛒
+                            <img
+                                src="/NetMart_logo.png"
+                                alt="NetMart Logo"
+                            />
                         </div>
 
                         <div>

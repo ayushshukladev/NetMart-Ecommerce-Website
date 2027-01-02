@@ -73,6 +73,8 @@
     height: 48px;
     display: grid;
     place-items: center;
+    overflow: hidden;
+    padding: 4px;
 
     background: linear-gradient(145deg, #291506, #0e1019);
     border: 1px solid rgba(249, 115, 22, .5);
@@ -80,6 +82,14 @@
 
     font-size: 25px;
     box-shadow: 0 0 18px rgba(249, 115, 22, .12);
+}
+
+.sidebar-logo img,
+.admin-heading-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 10px;
 }
 
 .sidebar-brand h2 {

@@ -222,6 +222,7 @@ const Checkout = () => {
         try {
             const razorpayKey =
                 process.env.REACT_APP_RAZORPAY_KEY_ID;
+            console.log("Razorpay Key:", razorpayKey);
 
             if (!window.Razorpay || !razorpayKey) {
                 await completeWithStudentBypass(
@@ -233,7 +234,7 @@ const Checkout = () => {
             }
 
             // Create Razorpay order
-            const orderRes = await fetch("/api/payments/order", {
+            const orderRes = await fetch("/api/payment/order", {
                 method: "POST",
                 headers: getHeaders(),
                 body: JSON.stringify({
@@ -277,7 +278,7 @@ const Checkout = () => {
                 handler: async (paymentResponse) => {
                     try {
                         const verifyRes = await fetch(
-                            "/api/payments/verify",
+                            "/api/payment/verify",
                             {
                                 method: "POST",
                                 headers: getHeaders(),

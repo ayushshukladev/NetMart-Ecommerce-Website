@@ -2,7 +2,7 @@
     width: 92%;
     max-width: 1400px;
     margin: 50px auto;
-    color: #fff;
+    color: #faf7f7;
     min-height: 70vh;
 }
 
@@ -16,10 +16,11 @@
 .cart-header h1 {
     font-size: 32px;
     margin-bottom: 8px;
+    color: #050505;
 }
 
 .cart-header p {
-    color: #aaa;
+    color: #050505;
 }
 
 .continue-shopping {
